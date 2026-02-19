@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Malicious Page</title>
+</head>
+<body>
+
+    <h2>Nothing to see here</h2>
+    <img src="photo/scam3.jpg" alt="">
+
+    <script>
+        if (window.opener) {
+            window.opener.location = "fake_page.html";
+        }
+    </script>
+
+</body>
+</html>

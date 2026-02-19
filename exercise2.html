@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cambodia Admin Selection - Sky Edition</title>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@4.12.10/dist/full.min.css" rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="exercise2.js" defer></script>
+    <style>
+        body { background-color: #1a1a2e; }
+        .celestial-input { background-color: #16213e !important; border-color: #d4af37 !important; color: #93c5fd !important; }
+        .celestial-input:disabled { opacity: 0.3; border-color: #1e293b !important; }
+    </style>
+</head>
+<body class="min-h-screen flex items-center justify-center p-4 font-serif">
+
+    <div class="card w-full max-w-lg bg-[#16213e]/90 shadow-2xl border-t-4 border-[#d4af37]">
+        <div class="card-body">
+            <div class="flex items-center gap-3 mb-6">
+                <h2 class="card-title text-[#d4af37] text-2xl italic">Location Selector</h2>
+            </div>
+
+            <form action="https://jsonplaceholder.typicode.com/posts" method="post">
+                <div class="grid grid-cols-1 gap-4">
+                    <div class="form-control">
+                        <label class="label"><span class="label-text text-blue-300 font-bold italic">Province</span></label>
+                        <select id="province" name="province" class="select select-bordered w-full celestial-input">
+                            <option value="" disabled selected>Select Province</option>
+                        </select>
+                    </div>
+
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                        <div class="form-control">
+                            <label class="label"><span class="label-text text-blue-300 font-bold italic">District</span></label>
+                            <select id="district" name="district" class="select select-bordered w-full celestial-input" disabled>
+                                <option value="" disabled selected>Select District</option>
+                            </select>
+                        </div>
+                        <div class="form-control">
+                            <label class="label"><span class="label-text text-blue-300 font-bold italic">Commune</span></label>
+                            <select id="commune" name="commune" class="select select-bordered w-full celestial-input" disabled>
+                                <option value="" disabled selected>Select Commune</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-control">
+                        <label class="label"><span class="label-text text-blue-300 font-bold italic">Village </span></label>
+                        <select id="village" name="village" class="select select-bordered w-full celestial-input" disabled>
+                            <option value="" disabled selected>Select Village</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="card-actions justify-between mt-8">
+                    <button type="button" class="btn btn-ghost text-blue-400 italic" onclick="window.location.reload()">Reset Path</button>
+                    <button type="submit" class="btn bg-[#d4af37] hover:bg-[#b8962e] text-[#1a1a2e] font-bold border-none px-10">Submit</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</body>
+</html>
